@@ -6,4 +6,4 @@ Aquí probaremos la creación de páginas Wiki.
 * Ble
 * Bli
 
-Para saber los pasos de instalación del videojuego puedes visitar el siguiente [enlace](Instalacion)
+Para saber los pasos de instalación del videojuego puedes visitar el siguiente [enlace](Instalación)
